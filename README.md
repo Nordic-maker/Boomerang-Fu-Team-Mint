@@ -18,7 +18,7 @@ Do not download GitHub’s automatically generated **Source code** files if you 
 
 - Team Mint plugin version: `1.3.46`
 - Release tag: `v1.3.46`
-- Release name: **Team Mint Version 2**
+- Release name: **Team Mint Version 3**
 - Loader requirement: BepInEx 5
 - Platform: Windows
 - Game: Boomerang Fu
